@@ -1,7 +1,8 @@
+
 <!DOCTYPE html>
-<!-- saved from url=(0044)http://127.0.0.1:5500/index%202.html#galeria -->
-<html lang="es"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-  
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Richard Hamilton | Pop Art</title>
   <link rel="stylesheet" href="styles.css">
@@ -9,28 +10,14 @@
 
 <body>
 
-  <!-- NAVEGACIÓN FIJA -->
-  <nav id="navbar">
-    <div class="nav-container">
-      <a href="http://127.0.0.1:5500/index%202.html#" class="nav-logo">Richard Hamilton</a>
-      <ul class="nav-menu">
-        <li><a href="http://127.0.0.1:5500/index%202.html#portada" class="nav-link">Inicio</a></li>
-        <li><a href="http://127.0.0.1:5500/index%202.html#biografia" class="nav-link">Biografía</a></li>
-        <li><a href="http://127.0.0.1:5500/index%202.html#obras" class="nav-link">Obras</a></li>
-        <li><a href="http://127.0.0.1:5500/index%202.html#galeria" class="nav-link">Galería</a></li>
-        <li><a href="http://127.0.0.1:5500/index%202.html#curiosidades" class="nav-link">Curiosidades</a></li>
-      </ul>
-    </div>
-  </nav>
-
-  <!-- HEADER PRINCIPAL -->
+  <!-- HEADER -->
   <header id="portada">
     <div class="portada-content">
       <h1>Richard Hamilton</h1>
       <p>Pionero del Pop Art británico</p>
     </div>
     <div class="portada-image">
-      <img src="./Richard Hamilton _ Pop Art_files/hombre.jpg" alt="Richard Hamilton - Just what is it">
+      <img src="astro.jpg" alt="Richard Hamilton - Just what is it">
     </div>
   </header>
 
@@ -79,12 +66,93 @@ Una obra más política, inspirada en el conflicto de Irlanda del Norte. Muestra
     </article>
   </section>
 
-  <!-- GALERÍA -->
+  <!-- GALERÍA - MUSEO DIGITAL -->
   <section id="galeria">
-    <h2>Galería</h2>
-    <div class="grid-galeria">
-      <img src="./Richard Hamilton _ Pop Art_files/imagen mujer.jpg" alt="Obra de Richard Hamilton">
-      <img src="./Richard Hamilton _ Pop Art_files/cuadros.jpg" alt="Obra de Richard Hamilton">
+    <div class="galeria-header">
+      <h2>Galería de Obras</h2>
+      <p class="galeria-subtitle">Museo Digital Interactivo</p>
+    </div>
+
+    <!-- GALERÍA PRINCIPAL GRANDE -->
+    <div class="galeria-principal">
+      <div class="obra-destacada">
+        <div class="obra-imagen-contenedor">
+          <img src="imagen mujer.jpg" alt="Just what is it that makes today's homes so different, so appealing?" id="imagenPrincipal">
+          <div class="marco-museo"></div>
+        </div>
+        <div class="obra-info">
+          <h3 id="tituloPrincipal">Just what is it that makes today's homes so different, so appealing?</h3>
+          <div class="obra-meta">
+            <p id="fechaPrincipal" class="fecha-obra"><strong>1956</strong></p>
+            <p class="artista-obra">Richard Hamilton</p>
+          </div>
+          <p id="descripcionPrincipal">Obra magna del Pop Art británico. Este collage revolucionario combina publicidad, objetos de consumo y figuras humanas para mostrar cómo la sociedad moderna está completamente dominada por el consumo y los medios de comunicación.</p>
+          <div class="obra-detalles">
+            <p><strong>Técnica:</strong> Collage, fotografía y serigrafía</p>
+            <p><strong>Movimiento:</strong> Pop Art</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- GALERÍA DE MINIATURAS -->
+    <div class="galeria-miniaturas">
+      <div class="miniatura-item" onclick="cambiarObra(0)">
+        <img src="cafe.jpg" alt="Obra 1">
+        <div class="miniatura-label">
+          <p>Just what is it...</p>
+          <span>1956</span>
+        </div>
+      </div>
+      <div class="miniatura-item" onclick="cambiarObra(1)">
+        <img src="imagen coche.jpg" alt="Obra 2">
+        <div class="miniatura-label">
+          <p>Swingeing London 67</p>
+          <span>1968</span>
+        </div>
+      </div>
+      <div class="miniatura-item" onclick="cambiarObra(2)">
+        <img src="hombre.jpg" alt="Obra 3">
+        <div class="miniatura-label">
+          <p>Interior</p>
+          <span>1964</span>
+        </div>
+      </div>
+      <div class="miniatura-item" onclick="cambiarObra(3)">
+        <img src="imagen pelo.jpg" alt="Obra 4">
+        <div class="miniatura-label">
+          <p>Popular Culture Assembly</p>
+          <span>1963</span>
+        </div>
+      </div>
+      <div class="miniatura-item" onclick="cambiarObra(4)">
+        <img src="cuadros.jpg" alt="Obra 5">
+        <div class="miniatura-label">
+          <p>$he</p>
+          <span>1958</span>
+        </div>
+      </div>
+      <div class="miniatura-item" onclick="cambiarObra(5)">
+        <img src="" alt="Obra 6">
+        <div class="miniatura-label">
+          <p>The Citizen</p>
+          <span>1981</span>
+        </div>
+      </div>
+      <div class="miniatura-item" onclick="cambiarObra(6)">
+        <img src="g" alt="Obra 7">
+        <div class="miniatura-label">
+          <p>Mixed Media I</p>
+          <span>1960s</span>
+        </div>
+      </div>
+      <div class="miniatura-item" onclick="cambiarObra(7)">
+        <img src=" alt="Obra 8">
+        <div class="miniatura-label">
+          <p>Mixed Media II</p>
+          <span>1960s</span>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -107,59 +175,22 @@ Una obra más política, inspirada en el conflicto de Irlanda del Norte. Muestra
       <li><a href="https://www.barnebys.es/blog/richard-hamilton-el-padrino-del-pop-art" target="_blank">Barnebys - Richard Hamilton: El padrino del Pop Art</a></li>
       <li>Museo Tate</li>
       <li>Royal Academy of Arts</li>
-        
-
-  <!-- GALERÍA -->
-  <section id="galeria">
-    <h2>Galería</h2>
-    <div class="grid-galeria">
-      <img src="./Richard Hamilton _ Pop Art_files/imagen pelo.jpg" alt="Obra de Richard Hamilton">
-      <img src="./Richard Hamilton _ Pop Art_files/cafe.jpg" alt="Obra de Richard Hamilton">
-      <img src="./Richard Hamilton _ Pop Art_files/astro.jpg" alt="Obra de Richard Hamilton">
-      <img src="./Richard Hamilton _ Pop Art_files/imagen coche.jpg" alt="Obra de Richard Hamilton">
-      
-    </div>
-  </section>
     </ul>
   </footer>
 
-<!-- Code injected by live-server -->
-<script>
-	// <![CDATA[  <-- For SVG support
-	if ('WebSocket' in window) {
-		(function () {
-			function refreshCSS() {
-				var sheets = [].slice.call(document.getElementsByTagName("link"));
-				var head = document.getElementsByTagName("head")[0];
-				for (var i = 0; i < sheets.length; ++i) {
-					var elem = sheets[i];
-					var parent = elem.parentElement || head;
-					parent.removeChild(elem);
-					var rel = elem.rel;
-					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
-						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
-						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
-					}
-					parent.appendChild(elem);
-				}
-			}
-			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
-			var address = protocol + window.location.host + window.location.pathname + '/ws';
-			var socket = new WebSocket(address);
-			socket.onmessage = function (msg) {
-				if (msg.data == 'reload') window.location.reload();
-				else if (msg.data == 'refreshcss') refreshCSS();
-			};
-			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
-				console.log('Live reload enabled.');
-				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
-			}
-		})();
-	}
-	else {
-		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
-	}
-	// ]]>
-</script>
+  <script src="script.js"></script>
+  div class="miniatura-item" onclick="cambiarObra(4)">
+        <img src="hombre.jpg" alt="Obra 5">
+        <div class="miniatura-label">
+          <p>$he</p>
+          div class="miniatura-item" onclick="cambiarObra(4)">
+        <img src="cuadros.jpg" alt="Obra 5">
+        <div class="miniatura-label">
+          <p>$he</p>
+          div class="miniatura-item" onclick="cambiarObra(4)">
+        <img src="astro.jpg" alt="Obra 5">
+        <div class="miniatura-label">
+          <p>$he</p>
+</body>
+</html>/* 
 
-</body></html>
